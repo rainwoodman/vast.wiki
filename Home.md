@@ -1,5 +1,8 @@
 Welcome to the vast wiki!
 
+VALA doc that works:
+
+http://www.valadate.org:8000
 
 Links:
 
